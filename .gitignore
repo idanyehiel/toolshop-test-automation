@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Take-home brief (kept local only)
+QA_Automation_Take_Home_Brief.pdf
+
+# PyCharm / JetBrains IDE settings
+.idea/
