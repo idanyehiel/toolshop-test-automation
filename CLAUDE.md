@@ -115,3 +115,4 @@ Before submitting: open the repo link in a private (logged-out) browser window a
 - Favor API-layer tests for breadth and UI tests only for critical user journeys.
 - Design test data to be unique per run/worker so concurrent runs don't collide.
 - Don't commit unless asked; when committing, keep commits small and descriptive.
+- **Keep everything simple.** The main goal is testing the **customer side** of the store (browse, cart, checkout, account). Avoid over-engineering.
