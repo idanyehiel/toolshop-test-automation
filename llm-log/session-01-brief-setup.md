@@ -3,7 +3,7 @@
 - **Tool:** Claude Code (CLI)
 - **Led to commits:**
   - `defb631` — Add CLAUDE.md guidelines, ignore brief PDF and .idea (prompts 1–3)
-  - Follow-up commit "Update session-01 prompt log with commit hash" (prompt 4; referenced in that commit's message)
+  - `935bfee` — Update session-01 prompt log with commit hash (prompt 4)
 
 ## Prompts (unedited)
 
