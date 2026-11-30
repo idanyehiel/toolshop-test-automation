@@ -1,8 +1,9 @@
 # Session 01 — Reading the brief & repo setup
 
-- **Date:** 2026-12-01
 - **Tool:** Claude Code (CLI)
-- **Led to commit:** "Add CLAUDE.md guidelines, ignore brief PDF and .idea" (this log file is referenced in the commit message)
+- **Led to commits:**
+  - `defb631` — Add CLAUDE.md guidelines, ignore brief PDF and .idea (prompts 1–3)
+  - Follow-up commit "Update session-01 prompt log with commit hash" (prompt 4; referenced in that commit's message)
 
 ## Prompts (unedited)
 
@@ -33,4 +34,12 @@ yes add .idea to gitignore
 yes commit and store the log in the folder
 ```
 
-**Outcome:** This log file was created and everything was committed.
+**Outcome:** This log file was created and everything was committed in `defb631`.
+
+### Prompt 4
+```
+remove the date from it and do not forget to add the commit hash to the log
+```
+
+**Outcome:** Removed the date from this log and added the commit hash `defb631`. Committed as a new
+commit (no amend, to keep history unrewritten).
