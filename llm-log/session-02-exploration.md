@@ -3,7 +3,7 @@
 - **Tool:** Claude Code (CLI)
 - **Led to commits:**
   - `a66f66b` — Add exploration notes for the app and API (prompts 1–2, 6–7)
-  - Next commit "Add test plan" (prompts 3–25; referenced in that commit's message)
+  - `c77722c` — Add test plan (prompts 3–25)
 
 ## Prompts (unedited)
 

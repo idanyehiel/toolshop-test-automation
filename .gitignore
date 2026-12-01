@@ -223,7 +223,12 @@ __marimo__/
 .streamlit/secrets.toml
 
 # Take-home brief (kept local only)
-QA_Automation_Take_Home_Brief.pdf
+docs/QA_Automation_Take_Home_Brief.pdf
 
 # PyCharm / JetBrains IDE settings
 .idea/
+
+# Test run output
+allure-results/
+allure-report/
+test-results/
