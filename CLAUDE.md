@@ -116,3 +116,19 @@ Before submitting: open the repo link in a private (logged-out) browser window a
 - Design test data to be unique per run/worker so concurrent runs don't collide.
 - Don't commit unless asked; when committing, keep commits small and descriptive.
 - **Keep everything simple.** The main goal is testing the **customer side** of the store (browse, cart, checkout, account). Avoid over-engineering.
+
+## Code rules (follow on every change)
+- **Follow the plan.** Structure, layers, tools and test data rules come from `TEST_PLAN.md`; don't drift from it silently.
+- **Code location:**
+  - `config/` — environments and settings only.
+  - `src/api/` — one client per area; methods only call endpoints (plus small setup helpers that return ready data).
+  - `src/pages/` — one Page Object per screen; `data-test` locators only; actions and reads, no assertions.
+  - `src/data/` — test data factories and fixed data (addresses, cards).
+  - `tests/conftest.py` — fixtures and pytest hooks only; logic lives in `src/`.
+  - `tests/api/`, `tests/ui/` — tests only.
+- **Tests have no logic inside:** no loops, branching, payload building or raw HTTP/locator calls. A test arranges via fixtures/helpers, acts through a client or page, and asserts. Anything more goes into `src/` or a fixture.
+- **Reuse, no duplication:** before writing a helper, check whether one exists; repeated code moves into one shared function.
+- **Docstrings:** a short (one-line) docstring on every helper, client method, page method and fixture. Test names describe the behavior, so tests need no docstring.
+- **Comments:** no inline comments that repeat the code or narrate. Only a short comment for a non-obvious *why* (e.g. an API quirk).
+- **Style and good practices:** PEP 8, type hints on function signatures, clear descriptive names, small focused functions, no unused code or imports, no magic values (named constants or config).
+- **Simple and readable** beats clever. If a reviewer needs an explanation, simplify it.
